@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {
+      "owner": "your-org",
+      "repo": "n8n-workflows",
+      "name": "n8n Workflow Skill",
+      "description": "Common n8n workflow templates and execution support.",
+      "ref": "main",
+      "homepage": "https://github.com/your-org/n8n-workflows"
+    },
+    {
+      "owner": "your-org",
+      "repo": "csv-pipeline",
+      "name": "CSV Pipeline",
+      "description": "CSV parse, transform and export.",
+      "ref": "main",
+      "homepage": "https://github.com/your-org/csv-pipeline"
+    },
+    {
+      "owner": "company",
+      "repo": "internal-automation",
+      "name": "Internal Automation Skill",
+      "description": "Internal-only automation skill pack."
+    }
+  ]
+}
